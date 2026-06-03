@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Todo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="todoContainer">
+        <div class="todoHeader">
+            <h2><i class="fa-solid fa-clipboard-check"></i> Todo App</h2>
+        </div>
+
+        <div class="inputArea">
+            <input type="text" id="taskInput" placeholder="Enter Your Task!">
+            <button id="addBtn"><i class="fa-solid fa-plus" onclick="addFunction()"></i></button>
+        </div>
+
+        <ul class="taskList" id="taskList">
+            <li class="taskItem">   
+                <span class="taskText">Design the main UI layout</span>
+                <div class="taskButtons">
+                    <button class="editBtn" id="editTask1"><i class="fa-solid fa-pen"></i></button>
+                    <button class="deleteBtn" id="deleteTask1"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </li>
+            <li class="taskItem">
+                <span class="taskText">Set up HTML structure</span>
+                <div class="taskButtons">
+                    <button class="editBtn" id="editTask2"><i class="fa-solid fa-pen"></i></button>
+                    <button class="deleteBtn" id="deleteTask2"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </li>
+            <li class="taskItem">
+                <span class="taskText">Write custom CSS styles</span>
+                <div class="taskButtons">
+                    <button class="editBtn" id="editTask3"><i class="fa-solid fa-pen"></i></button>
+                    <button class="deleteBtn" id="deleteTask3"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </li>
+            <li class="taskItem">
+                <span class="taskText">Test responsive scrollbar</span>
+                <div class="taskButtons">
+                    <button class="editBtn" id="editTask4"><i class="fa-solid fa-pen"></i></button>
+                    <button class="deleteBtn" id="deleteTask4"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </li>
+            <li class="taskItem">
+                <span class="taskText">Prepare IDs for JavaScript</span>
+                <div class="taskButtons">
+                    <button class="editBtn" id="editTask5"><i class="fa-solid fa-pen"></i></button>
+                    <button class="deleteBtn" id="deleteTask5"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </li>
+        </ul>
+
+        <div class="todoFooter">
+            <button class="deleteAllBtn" id="deleteAllBtn">
+                <i class="fa-solid fa-trash-can"></i> Delete All
+            </button>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="app.js"></script>
+</body>
+</html>
